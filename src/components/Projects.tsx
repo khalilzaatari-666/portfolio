@@ -118,7 +118,7 @@ export default function Projects({ lang }: { lang: Lang }) {
                         rel="noopener noreferrer"
                         className="btn-ink"
                       >
-                        {t.live}
+                        {project.demo ? t.demo : t.live}
                         <ArrowUpRight width={15} height={15} />
                       </a>
                     )}

@@ -58,6 +58,7 @@ export type Project = {
   description: string;
   tags: string[];
   liveUrl?: string;
+  demo?: boolean; // liveUrl mène à une démo : bouton « Voir la démo »
   repoUrl?: string;
   image?: string; // capture d'écran, ex. "/images/horkos.png" (ratio 16:10 conseillé)
   year?: string;
@@ -231,13 +232,14 @@ const fr = {
 
   projectsSection: {
     eyebrow: "Projets",
-    title: ["Deux applications, ", "en ligne", "."] as Title,
+    title: ["Trois applications, ", "en ligne", "."] as Title,
     description: "Conçues et déployées de bout en bout, consultables aujourd'hui.",
     open: "Ouvrir",
     screenshot: "Capture d'écran de",
     project: "Projet",
     stack: "Stack",
     live: "Voir le site",
+    demo: "Voir la démo",
     code: "Code source",
   },
   projects: [
@@ -250,7 +252,19 @@ const fr = {
       year: "2026",
       image: "/images/pepiniere-demo.png",
       liveUrl: "https://nabatat-demo.vercel.app",
+      demo: true,
       repoUrl: "https://github.com/khalilzaatari-666/nabatat/tree/demo",
+    },
+    {
+      name: "Parapoint",
+      tagline: "Caisse et gestion de stock pour parapharmacies (démo)",
+      description:
+        "Logiciel de caisse et de gestion conçu pour les parapharmacies, présenté ici en démo (lecture seule, accès en un clic comme patron ou caissier, données fictives régénérées chaque nuit). Caisse tactile avec lecteur de codes-barres, ticket 80 mm et écran client, qui continue de vendre sans internet ; stock par lot et date de péremption (premier périmé, premier sorti), achats, fournisseurs et retours ; fidélité, crédit client, bons d'achat et promotions automatiques ; factures A4, rapports (chiffre d'affaires, marge, bénéfice, TVA) et journal des actions. Next.js 16 (App Router, Server Actions) & React 19 / TypeScript, PostgreSQL avec Drizzle ORM (PGlite embarqué pour une installation locale), Tailwind v4 et shadcn/ui, déployé sur Vercel avec Neon.",
+      tags: ["Next.js 16", "React 19", "PostgreSQL", "Drizzle ORM", "Tailwind v4", "Vercel"],
+      year: "2026",
+      image: "/images/parapoint.png",
+      liveUrl: "https://parapoint.vercel.app",
+      demo: true,
     },
     {
       name: "Horkos WM",
@@ -512,13 +526,14 @@ const en: Content = {
 
   projectsSection: {
     eyebrow: "Projects",
-    title: ["Two applications, ", "online", "."],
+    title: ["Three applications, ", "online", "."],
     description: "Designed and shipped end to end, open to explore today.",
     open: "Open",
     screenshot: "Screenshot of",
     project: "Project",
     stack: "Stack",
     live: "Visit site",
+    demo: "View demo",
     code: "Source code",
   },
   projects: [
@@ -531,7 +546,19 @@ const en: Content = {
       year: "2026",
       image: "/images/pepiniere-demo.png",
       liveUrl: "https://nabatat-demo.vercel.app",
+      demo: true,
       repoUrl: "https://github.com/khalilzaatari-666/nabatat/tree/demo",
+    },
+    {
+      name: "Parapoint",
+      tagline: "Point of sale and stock management for parapharmacies (demo)",
+      description:
+        "Point-of-sale and management software built for parapharmacies, shown here as a demo (read-only, one-click access as owner or cashier, sample data regenerated every night). Touch-screen till with barcode scanner, 80 mm receipts and a customer display, which keeps selling offline; stock tracked by batch and expiry date (first expired, first out), purchases, suppliers and returns; loyalty points, customer credit, gift vouchers and automatic promotions; A4 invoices, reports (revenue, margin, profit, VAT) and an activity log. Next.js 16 (App Router, Server Actions) & React 19 / TypeScript, PostgreSQL with Drizzle ORM (embedded PGlite for local installs), Tailwind v4 and shadcn/ui, deployed on Vercel with Neon.",
+      tags: ["Next.js 16", "React 19", "PostgreSQL", "Drizzle ORM", "Tailwind v4", "Vercel"],
+      year: "2026",
+      image: "/images/parapoint.png",
+      liveUrl: "https://parapoint.vercel.app",
+      demo: true,
     },
     {
       name: "Horkos WM",
@@ -792,14 +819,15 @@ const ar: Content = {
 
   projectsSection: {
     eyebrow: "المشاريع",
-    title: ["تطبيقان ", "متاحان اليوم", "."],
+    title: ["ثلاثة تطبيقات ", "متاحة اليوم", "."],
     description:
-      "صمّمتهما وبنيتهما وأطلقتهما بالكامل، ويمكنك تصفّحهما الآن.",
+      "صمّمتها وبنيتها وأطلقتها بالكامل، ويمكنك تصفّحها الآن.",
     open: "فتح",
     screenshot: "صورة من موقع",
     project: "مشروع",
     stack: "التقنيات المستعملة",
     live: "زيارة الموقع",
+    demo: "تجربة النسخة التجريبية",
     code: "الكود المصدري",
   },
   projects: [
@@ -812,7 +840,19 @@ const ar: Content = {
       year: "2026",
       image: "/images/pepiniere-demo.png",
       liveUrl: "https://nabatat-demo.vercel.app",
+      demo: true,
       repoUrl: "https://github.com/khalilzaatari-666/nabatat/tree/demo",
+    },
+    {
+      name: "Parapoint",
+      tagline: "برنامج الصندوق وتسيير المخزون لمحلات المنتجات شبه الصيدلانية (نسخة تجريبية)",
+      description:
+        "برنامج متكامل صمّمته لمحلات المنتجات شبه الصيدلانية (Parapharmacie)، وأعرضه هنا كنسخة تجريبية للاطلاع فقط: الدخول بنقرة واحدة كمالك أو كأمين صندوق، والبيانات وهمية وتتجدد كل ليلة. يضم صندوقًا بشاشة لمس يعمل بقارئ الباركود ويطبع التذاكر ويعرض المشتريات على شاشة موجهة للزبون، ويستمر في البيع حتى دون إنترنت. ويتابع المخزون حسب الدفعة وتاريخ انتهاء الصلاحية بحيث يُباع الأقرب انتهاءً أولًا، ويدير المشتريات والموردين والمرتجعات، ونقاط الوفاء، والبيع بالدَّين للزبائن، وقسائم الشراء والتخفيضات التلقائية، مع فواتير بحجم A4 وتقارير عن رقم المعاملات والهامش والربح والضريبة على القيمة المضافة، وسجل لكل العمليات.",
+      tags: ["Next.js 16", "React 19", "PostgreSQL", "Drizzle ORM", "Tailwind v4", "Vercel"],
+      year: "2026",
+      image: "/images/parapoint.png",
+      liveUrl: "https://parapoint.vercel.app",
+      demo: true,
     },
     {
       name: "Horkos WM",
