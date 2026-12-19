@@ -253,7 +253,6 @@ const fr = {
       image: "/images/pepiniere-demo.png",
       liveUrl: "https://nabatat-demo.vercel.app",
       demo: true,
-      repoUrl: "https://github.com/khalilzaatari-666/nabatat/tree/demo",
     },
     {
       name: "Parapoint",
@@ -290,7 +289,7 @@ const fr = {
     {
       company: "Horkos WM",
       role: "Développeur Full Stack",
-      period: "Juin 2026 à Août 2026",
+      period: "Août 2026 à Octobre 2026",
       url: "https://horkos-wm.com",
       bullets: [
         "Développement de la plateforme du cabinet Horkos Wealth Management (conseil en investissements financiers, régulé par l'AMMC) : site public, espace client et back-office.",
@@ -301,7 +300,7 @@ const fr = {
     {
       company: "Capitol.ma",
       role: "Développeur Full Stack",
-      period: "Oct 2025 à Août 2026",
+      period: "Février 2026 à Septembre 2026",
       bullets: [
         "Développement et maintenance de capitol.ma, plateforme d'investissement pour le marché marocain, en TypeScript full-stack.",
         "Back-end Node.js/Express avec Prisma & PostgreSQL : authentification complète, contrôle d'accès par rôles, rate limiting via Redis et validation/sanitisation des entrées.",
@@ -547,7 +546,6 @@ const en: Content = {
       image: "/images/pepiniere-demo.png",
       liveUrl: "https://nabatat-demo.vercel.app",
       demo: true,
-      repoUrl: "https://github.com/khalilzaatari-666/nabatat/tree/demo",
     },
     {
       name: "Parapoint",
@@ -584,7 +582,7 @@ const en: Content = {
     {
       company: "Horkos WM",
       role: "Full Stack Developer",
-      period: "Jun 2026 – Aug 2026",
+      period: "Aug 2026 – Oct 2026",
       url: "https://horkos-wm.com",
       bullets: [
         "Built the platform for Horkos Wealth Management (financial investment advisory, regulated by the AMMC): public website, client portal and back office.",
@@ -595,7 +593,7 @@ const en: Content = {
     {
       company: "Capitol.ma",
       role: "Full Stack Developer",
-      period: "Oct 2025 – Aug 2026",
+      period: "Feb 2026 – Sep 2026",
       bullets: [
         "Developed and maintained capitol.ma, an investment platform for the Moroccan market, in full-stack TypeScript.",
         "Node.js/Express back end with Prisma & PostgreSQL: full authentication, role-based access control, Redis rate limiting and input validation/sanitization.",
@@ -841,7 +839,6 @@ const ar: Content = {
       image: "/images/pepiniere-demo.png",
       liveUrl: "https://nabatat-demo.vercel.app",
       demo: true,
-      repoUrl: "https://github.com/khalilzaatari-666/nabatat/tree/demo",
     },
     {
       name: "Parapoint",
@@ -878,7 +875,7 @@ const ar: Content = {
     {
       company: "Horkos WM",
       role: "مطوّر مواقع وتطبيقات ويب",
-      period: "يونيو 2026 – أغسطس 2026",
+      period: "أغسطس 2026 – أكتوبر 2026",
       url: "https://horkos-wm.com",
       bullets: [
         "بناء المنصة الرقمية لمكتب Horkos Wealth Management (استشارات في الاستثمار المالي، معتمد لدى AMMC): موقع تعريفي، فضاء خاص بالعملاء، ولوحة إدارة.",
@@ -889,7 +886,7 @@ const ar: Content = {
     {
       company: "Capitol.ma",
       role: "مطوّر مواقع وتطبيقات ويب",
-      period: "أكتوبر 2025 – أغسطس 2026",
+      period: "فبراير 2026 – سبتمبر 2026",
       bullets: [
         "تطوير وصيانة capitol.ma، منصة للاستثمار موجّهة للسوق المغربية.",
         "بناء النظام الذي يعمل خلف المنصة: حسابات المستخدمين، الصلاحيات، حماية البيانات، ومنع الاستعمال المفرط أو المشبوه.",
