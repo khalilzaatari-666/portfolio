@@ -20,7 +20,7 @@ export const langNames: Record<Lang, { short: string; name: string }> = {
 // Données identiques dans les deux langues
 export const profile = {
   name: "Khalil Zaatari",
-  email: "khalilzaatari1@gmail.com",
+  email: "contact@khalilzaatari.com",
   phone: "+212 617 246 500",
   github: "https://github.com/khalilzaatari-666",
   linkedin: "https://www.linkedin.com/in/khalil-zaatari-9974031bb/",
